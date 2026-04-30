@@ -1,0 +1,5 @@
+Model,Accuracy,F1_Weighted,Train_Time_Seconds
+XGBoost,0.7764,0.7447,180.87
+LightGBM,0.7859,0.7385,64.25
+Random Forest,0.6277,0.6772,274.48
+Logistic Regression,0.2738,0.3403,7.36

@@ -265,6 +265,45 @@ The app includes:
 - confusion matrix charts
 - feature-importance charts
 
+## Deployment
+
+This repository is prepared for Streamlit Community Cloud deployment.
+
+The deployed app uses the saved best model artifacts:
+
+```text
+models/best_model.pkl
+models/best_model_name.txt
+models/scaler.pkl
+models/feature_names.pkl
+models/model_comparison.csv
+data/processed/label_encoders.pkl
+```
+
+Large files are intentionally not committed:
+
+```text
+data/raw/us_accidents.csv
+data/processed/accidents_processed.csv
+models/all_models/
+venv/
+```
+
+To deploy:
+
+1. Open [Streamlit Community Cloud](https://share.streamlit.io/)
+2. Sign in with GitHub
+3. Choose this repository
+4. Set the main file path to:
+
+```text
+app/main.py
+```
+
+5. Deploy the app
+
+The deployed app will use `models/best_model.pkl` for predictions. Locally, if additional model files exist inside `models/all_models/`, the app can also show those as selectable prediction models.
+
 ## Important Notes
 
 Do not run the Streamlit app with:
